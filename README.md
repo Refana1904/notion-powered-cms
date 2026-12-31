@@ -2,6 +2,12 @@
 
 An enterprise-grade, full-stack internal Content Management System built for **The Yellow Network (YZone), GCT**. It uses **Notion** as the single source of truth for content, **Google Identity Services (OAuth 2.0)** for Single Sign-On, and **server-enforced Role-Based Access Control (RBAC)** with signed HttpOnly session cookies.
 
+## Live Deployment
+
+**Live Application:** [Notion-Powered CMS](https://notion-cms-frontend.netlify.app/login)
+
+**Backend API:** https://notion-powered-cms-1.onrender.com
+
 ---
 
 ## 1. Project Overview
